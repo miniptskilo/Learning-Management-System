@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    
+   <header  id="header_id">
+       <div id="logodiv_id">
+         <img id="logoimg_id" src="../images/logo.png" alt="">
+        <p id="logop_id">byway</p>
+    </div>
+    <p>categories</p>
+    <div id="searchdiv_id">
+        <img id="searchimg_id" src="../images/search.png" alt="">
+        <p>search courses</p>
+    </div>
+    <p>teach on byway</p>
+    <div id="logos_id">
+        <img src="../images/heart.png" alt="">
+        <img src="../images/cart.png" alt="cart" class="cart-icon">
+        <img src="../images/bell.png" alt="">
+        <div id="j_logo_id"> j
+
+        </div>
+
+    </div>
+   </header>
+    <div class="container">
+        <div class="sidebar">
+            <h1>Design Courses</h1>
+            <p class="subtitle">All Development Courses</p>
+            
+            <button id="filter-button">
+                ☰ Filter
+            </button>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Rating</span>
+                    <span>^</span>
+                </div>
+                <div class="star-rating">
+                    <span class="stars-display">★★★★★</span>
+                </div>
+                <div class="star-rating">
+                    <span class="stars-display">★★★★</span>
+                    <span class="stars-empty">★</span>
+                </div>
+                <div class="star-rating">
+                    <span class="stars-display">★★★</span>
+                    <span class="stars-empty">★★</span>
+                </div>
+                <div class="star-rating">
+                    <span class="stars-display">★★</span>
+                    <span class="stars-empty">★★★</span>
+                </div>
+                <div class="star-rating">
+                    <span class="stars-display">★</span>
+                    <span class="stars-empty">★★★★</span>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Number of Chapters</span>
+                    <span>^</span>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox">
+                    <label>1-10</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox">
+                    <label>10-15</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" checked>
+                    <label>15-20</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox">
+                    <label>20-25</label>
+                </div>
+                <div class="see-more">See More ˅</div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Price</span>
+                    <span>^</span>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <div class="filter-header">
+                    <span>Category</span>
+                    <span>^</span>
+                </div>
+            </div>
+        </div>
+          <div class="main-content">
+        <div class="sort-bar">
+            <span>Sort By</span>
+            <select class="sort-select">
+                <option>Relevance</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Rating</option>
+            </select>
+        </div>
+           <div class="all-courses-grid">
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="../images/manwithlaptop.jpg" alt="">
+                </div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image"> <img src="../images/manwithlaptop.jpg" alt=""></div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image"> <img src="../images/manwithlaptop.jpg" alt=""></div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image"> <img src="../images/manwithlaptop.jpg" alt=""></div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image"> <img src="../images/manwithlaptop.jpg" alt=""></div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image"> <img src="../images/manwithlaptop.jpg" alt=""></div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image"> <img src="../images/manwithlaptop.jpg" alt=""></div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image"> <img src="../images/manwithlaptop.jpg" alt=""></div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="../images/manwithlaptop.jpg" alt="">
+                </div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">By Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Ratings)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+        </div>
+          <div class="pagination">
+            <button class="page-btn">‹</button>
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <button class="page-btn">›</button>
+        </div>
+        <h2>Popular Mentors</h2>
+        <div class="mentors-grid">
+            <div class="mentor-card">
+                <div class="mentor-image"><img src="../images/man.png" alt=""></div>
+                <div class="mentor-name">Ronald Richards</div>
+                <div class="mentor-title">UI/UX Designer</div>
+                <div class="mentor-stats">
+                    <span>⭐ 4.6</span>
+                    <span>2450 Students</span>
+                </div>
+            </div>
+            <div class="mentor-card">
+                <div class="mentor-image"><img src="../images/man.png" alt=""></div>
+                <div class="mentor-name">Ronald Richards</div>
+                <div class="mentor-title">UI/UX Designer</div>
+                <div class="mentor-stats">
+                    <span>⭐ 4.6</span>
+                    <span>2450 Students</span>
+                </div>
+            </div>
+            <div class="mentor-card">
+                <div class="mentor-image"><img src="../images/man.png" alt=""></div>
+                <div class="mentor-name">Ronald Richards</div>
+                <div class="mentor-title">UI/UX Designer</div>
+                <div class="mentor-stats">
+                    <span>⭐ 4.6</span>
+                    <span>2450 Students</span>
+                </div>
+            </div>
+            <div class="mentor-card">
+                <div class="mentor-image">
+                    <img src="../images/man.png" alt="">
+                </div>
+                <div class="mentor-name">Ronald Richards</div>
+                <div class="mentor-title">UI/UX Designer</div>
+                <div class="mentor-stats">
+                    <span>⭐ 4.6</span>
+                    <span>2450 Students</span>
+                </div>
+            </div>
+            <div class="mentor-card">
+                <div class="mentor-image"><img src="../images/man.png" alt=""></div>
+                <div class="mentor-name">Ronald Richards</div>
+                <div class="mentor-title">UI/UX Designer</div>
+                <div class="mentor-stats">
+                    <span>⭐ 4.6</span>
+                    <span>2450 Students</span>
+                </div>
+            </div>
+        </div>
+        <h2>Featured Courses</h2>
+        <div class="featured-courses-grid">
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="../images/manwithlaptop.jpg" alt="">
+                </div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Reviews)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image">
+                 <img src="../images/manwithlaptop.jpg" alt="">                </div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Reviews)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image">
+                <img src="../images/manwithlaptop.jpg" alt="">                </div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Reviews)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image">
+                      <img src="../images/manwithlaptop.jpg" alt="">                </div>
+                <div class="course-info">
+                    <div class="course-title">Beginner's Guide to Design</div>
+                    <div class="course-author">Ronald Richards</div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(1200 Reviews)</span>
+                    </div>
+                    <div class="course-details">22 Total Hours. 155 Lectures. Beginner</div>
+                    <div class="price">$149.9</div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+   
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                 <h3>
+                    <img src="../images/logo.png" alt="Byway Logo">
+                    Byway
+                </h3>
+                <p>Empowering learners through accessible and engaging online education.</p>
+                <p>Byway is a leading online learning platform dedicated to providing high-quality, flexible, and affordable educational experiences.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Get Help</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Latest Articles</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-section">
+                <h3>Programs</h3>
+                <a href="#">Art & Design</a>
+                <a href="#">Business</a>
+                <a href="#">IT & Software</a>
+                <a href="#">Languages</a>
+                <a href="#">Programming</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Address: 123 Main Street, Anytown, CA 12345</p>
+                <p>Tel: +123-456-7890</p>
+                <p>Mail: byway@webkul.in</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="social-icons">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="GitHub">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/X_logo_2023.svg" alt="X">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
